@@ -55,6 +55,12 @@ A five-aircraft collection based on the US Navy Sunliners for the F/A-18E.
 
 [View Sunliners previews](gallery/F-18E/Sunliners/README.md)
 
+### F/A-18F Black Aces
+
+A four-skin collection based on the US Navy VFA-41 Black Aces for the F/A-18F.
+
+[View Black Aces previews](gallery/F-18F/Black-Aces/README.md)
+
 ## Installation
 
 These skins are intended to be installed with **Ace Combat 8 SKIN STUDIO** and require **ACE8 MOD LAUNCHER AND LOADER**. Detailed installation instructions are available in [INSTALLATION.md](INSTALLATION.md).
